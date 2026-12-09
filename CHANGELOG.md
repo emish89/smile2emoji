@@ -1,3 +1,9 @@
+## [3.20.4](https://github.com/emish89/smile2emoji/compare/v3.20.3...v3.20.4) (2026-12-09)
+
+### Bug Fixes :bug:
+
+* **deps:** package updated and deploy ([12814ea](https://github.com/emish89/smile2emoji/commit/12814ea53c33969f6a2ac9e04a16573747055173))
+
 ## [3.20.3](https://github.com/emish89/smile2emoji/compare/v3.20.2...v3.20.3) (2026-11-14)
 
 ### Bug Fixes :bug:
